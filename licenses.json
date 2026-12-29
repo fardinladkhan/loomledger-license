@@ -6,4 +6,7 @@
 },
 {
   "fa1f0789a6f06352cbd471b9efe7af5ba446b44e0e5520d5e5b3973d1c9db788": {"name":"Wahid PC","status":"active","expiry":"2027-12-31","machine": "M-0AD7-7834-E7C0"}
+},
+{
+  "053745edfca410e4c4d259a39a44e27794646fea3c05edfb8a2675e06336cde5": {"name":"Fardin PC","status":"active","expiry":"2027-12-31"}
 }
